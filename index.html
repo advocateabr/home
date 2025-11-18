@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advocate Akanksha Basundhra Raje - Legal Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            font-family: 'Georgia', 'Times New Roman', serif; 
+            line-height: 1.6; 
+            color: #e0e0e0;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #404040 100%);
+            min-height: 100vh;
+        }
+        
+        .container { 
+            max-width: 1000px; 
+            margin: 0 auto; 
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        header { 
+            text-align: center; 
+            margin-bottom: 50px; 
+            padding: 40px 0;
+            background: linear-gradient(135deg, #8b4513, #a0522d, #cd853f);
+            margin: -20px -20px 50px -20px;
+            border-radius: 15px 15px 0 0;
+            color: #fff;
+        }
+        
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            border: 3px solid #fff;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        h1 { 
+            font-size: 2.8em; 
+            margin-bottom: 10px; 
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .subtitle { 
+            font-size: 1.2em; 
+            margin-bottom: 20px; 
+            opacity: 0.9;
+        }
+        
+        .legal-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 0.9em;
+            font-weight: bold;
+            margin-top: 10px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .section { 
+            margin-bottom: 40px; 
+        }
+        
+        h2 { 
+            font-size: 2em;
+            color: #d4af37;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #d4af37;
+            padding-bottom: 10px;
+        }
+        
+        .education-item, .specialization-item { 
+            background: #2a2a2a;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+            border-left: 4px solid #d4af37;
+        }
+        
+        .university { 
+            font-weight: bold; 
+            font-size: 1.3em; 
+            color: #d4af37;
+            margin-bottom: 8px;
+        }
+        
+        .degree { 
+            color: #b0b0b0; 
+            margin: 8px 0; 
+            font-size: 1.1em;
+        }
+        
+        .year { 
+            background: linear-gradient(135deg, #8b4513, #cd853f);
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            display: inline-block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .specializations { 
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .specialization { 
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(244, 208, 63, 0.2));
+            color: #d4af37;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+            border: 2px solid rgba(139, 69, 19, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .specialization:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(139, 69, 19, 0.2);
+            border-color: #d4af37;
+        }
+        
+        .contact { 
+            text-align: center; 
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact a { 
+            display: inline-block;
+            background: linear-gradient(135deg, #d4af37, #f4d03f);
+            color: #000;
+            text-decoration: none; 
+            margin: 10px 15px;
+            padding: 12px 25px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .contact a:hover { 
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(139, 69, 19, 0.3);
+        }
+        
+        .practice-areas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+        
+        .practice-area {
+            background: #2a2a2a;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border-top: 4px solid #d4af37;
+        }
+        
+        .practice-area h3 {
+            color: #d4af37;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .practice-area ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .practice-area li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .practice-area li:before {
+            content: "⚖️";
+            position: absolute;
+            left: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .container { margin: 10px; padding: 15px; }
+            h1 { font-size: 2.2em; }
+            .specializations { grid-template-columns: 1fr; }
+            .practice-areas { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-img">
+                <img src="advocate_image.jpeg" alt="Advocate Akanksha Basundhra Raje">
+            </div>
+            <h1>Advocate Akanksha Basundhra Raje</h1>
+            <p class="subtitle">Legal Practitioner & Advocate</p>
+            <div class="legal-badge">Jharkhand High Court </div>
+        </header>
+
+        <section class="section">
+            <h2>📚 Education</h2>
+            <div class="education-item">
+                <div class="university">ICFAI University</div>
+                <div class="degree">Bachelor of Laws (BBA LLB)</div>
+                <p>Graduated with comprehensive knowledge in legal principles, constitutional law, and judicial procedures. Specialized coursework in criminal and civil law practices.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>⚖️ Areas of Specialization</h2>
+            <div class="specializations">
+                <div class="specialization">Criminal Law</div>
+                <div class="specialization">Civil Law</div>
+                <div class="specialization">Legal Consultation</div>
+                <div class="specialization">Service Matter</div>
+                <div class="specialization">Corporate Law</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🏛️ Practice Areas</h2>
+            <div class="practice-areas">
+                <div class="practice-area">
+                    <h3>Criminal Law</h3>
+                    <ul>
+                        <li>Criminal Defense</li>
+                        <li>Bail Applications</li>
+                        <li>Criminal Appeals</li>
+                        <li>White Collar Crimes</li>
+                        <li>Domestic Violence Cases</li>
+                        <li>Cyber Crime Defense</li>
+                    </ul>
+                </div>
+                <div class="practice-area">
+                    <h3>Civil Law</h3>
+                    <ul>
+                        <li>Property Disputes</li>
+                        <li>Contract Law</li>
+                        <li>Family Law</li>
+                        <li>Consumer Protection</li>
+                        <li>Civil Litigation</li>
+                        <li>Tort Claims</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>💼 Professional Approach</h2>
+            <div class="specialization-item">
+                <p> I bring fresh perspectives combined with solid legal foundation to every case. My approach focuses on thorough case analysis, client-centered representation, and ethical practice. I am committed to providing accessible legal services while maintaining the highest standards of professional integrity.</p>
+                <br>
+                <p>Specializing in both criminal and civil matters, I offer comprehensive legal support from initial consultation through court representation. My goal is to ensure that every client receives dedicated attention and effective legal advocacy.</p>
+            </div>
+        </section>
+
+        <section class="section contact">
+            <h2>📞 Contact</h2>
+            <p style="margin-bottom: 20px;">Ready to provide legal assistance and consultation</p>
+            <a href="mailto:advocateakankshabr@gmail.com">Schedule Consultation</a>
+        </section>
+    </div>
+</body>
+</html>
